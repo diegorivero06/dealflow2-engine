@@ -1,14 +1,19 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Flowmaps,the logic layer for agents and developers,Agent infrastructure / AI devops,2,for agents|token spend,,,,,,https://flowmaps.ai/
+Flat fee inference limited by speed, not tokens,,Compute & energy scarcity,1,inference,,,,,,https://wideband.dev/app?promo=HACKERNEWS
+Multi Agent Orchestration Setup,,AI-native back office,1,erp,,,,,,https://github.com/robertodf99/fde-toolkit
+DungeonSlash,A procedural roguelike dungeon crawler in the browser,Defense-tech & autonomous systems,1,swarm,,,,,,https://dungeonslash.noghartt.dev
+M3llo,voice; streams and a crew feed. Rust/C++; 80MB RAM,AI-native back office,1,erp,,,,,,https://m3llo.app
+TradeGate,Deterministic pre-trade firewall for AI trading agents,Financial-services decision infrastructure,1,trading agents,,,,,,https://github.com/hkedia08/tradegate
+Operating System x86,64 Written From Scratch,AI-native back office,1,erp,,,,,,https://news.ycombinator.com/item?id=50686739
+Aksh,A native wysiwyg editor written in Chez Scheme and GTK,AI-native back office,1,erp,,,,,,https://get-aksh.com/
+Appstore for your AI (that also checks for malware),,AI-native back office,1,erp,,,,,,https://calyban.com/
+Lanes, computer,use agents that find your first users,Vertical AI-native operating systems,1,os for,,,,,,https://trylanes.com
+Daily open job postings for 925 US stocks, from their own career sites,,Contrarian consumer,1,career,,,,,,https://glitchbound-jobs.pages.dev/hiring-trends/
 Orion game launcher, one app to rule them all,,AI-native back office,1,erp,,,,,,https://orion-launcher.com/en/
 Accurate Models of Microcontrollers,,Contrarian consumer,1,consumer,,,,,,https://news.ycombinator.com/item?id=50676612
 Started open source course for DevOps engineers with open governance,,Agent security & identity,1,governance,,,,,,https://damn.academy/?lang=en#/profession/devops
 Fleetlayer,Framework for running many AI agents on multiple machines,AI-native back office,1,erp,,,,,,https://fleetlayer.ai/
-Uplytics,if uptimerobot and plausible analytics had a baby,Physical AI / robotics economics,1,robot,,,,,,https://uplytics.si/
-Open,source ESP32 desk body for a local AI assistant,Physical AI / robotics economics,1,robot,,,,,,https://www.bobebot.com/body
-Wots,restaurant recommendations from people with your taste,Vertical AI-native operating systems,1,restaurant,,,,,,https://wots.io/
-Open,Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn,AI-native back office,1,erp,,,,,,https://github.com/legend-of-alan/ghostmode
 India’s Humyn Labs raises $47M to feed US robotics companies the data they need,Founded in February; Humyn Labs competes with startups such as Mecka AI and XDOF; with about 90% of its revenue coming from the U.S.,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/
 AI data centers are becoming harder to build, and neoclouds are feeling it,⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run; and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T,Compute & energy scarcity,1,data center,,,,,,https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/
 Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
