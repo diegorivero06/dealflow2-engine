@@ -1,23 +1,22 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Flat fee inference limited by speed, not tokens,,Compute & energy scarcity,1,inference,,,,,,https://wideband.dev/app?promo=HACKERNEWS
-Multi Agent Orchestration Setup,,AI-native back office,1,erp,,,,,,https://github.com/robertodf99/fde-toolkit
-DungeonSlash,A procedural roguelike dungeon crawler in the browser,Defense-tech & autonomous systems,1,swarm,,,,,,https://dungeonslash.noghartt.dev
-M3llo,voice; streams and a crew feed. Rust/C++; 80MB RAM,AI-native back office,1,erp,,,,,,https://m3llo.app
-TradeGate,Deterministic pre-trade firewall for AI trading agents,Financial-services decision infrastructure,1,trading agents,,,,,,https://github.com/hkedia08/tradegate
-Operating System x86,64 Written From Scratch,AI-native back office,1,erp,,,,,,https://news.ycombinator.com/item?id=50686739
-Aksh,A native wysiwyg editor written in Chez Scheme and GTK,AI-native back office,1,erp,,,,,,https://get-aksh.com/
-Appstore for your AI (that also checks for malware),,AI-native back office,1,erp,,,,,,https://calyban.com/
-Lanes, computer,use agents that find your first users,Vertical AI-native operating systems,1,os for,,,,,,https://trylanes.com
-Daily open job postings for 925 US stocks, from their own career sites,,Contrarian consumer,1,career,,,,,,https://glitchbound-jobs.pages.dev/hiring-trends/
-Orion game launcher, one app to rule them all,,AI-native back office,1,erp,,,,,,https://orion-launcher.com/en/
-Accurate Models of Microcontrollers,,Contrarian consumer,1,consumer,,,,,,https://news.ycombinator.com/item?id=50676612
-Started open source course for DevOps engineers with open governance,,Agent security & identity,1,governance,,,,,,https://damn.academy/?lang=en#/profession/devops
-Fleetlayer,Framework for running many AI agents on multiple machines,AI-native back office,1,erp,,,,,,https://fleetlayer.ai/
-India’s Humyn Labs raises $47M to feed US robotics companies the data they need,Founded in February; Humyn Labs competes with startups such as Mecka AI and XDOF; with about 90% of its revenue coming from the U.S.,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/
+Nylon Robotics SDK (Baremetal on Pi, Linux,Free),Physical AI / robotics economics,2,robot|robotics,,,,,,https://nylon.grandtheorem.com/
+I was hired by an AI agent to make a website,,Vertical AI-native operating systems,1,hotel,,,,,,https://agentlayover.io
+Business potential in being the necessary middleman,,AI-native back office,1,erp,,,,,,https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44
+A play,money BTC prediction market that resolves every 60 seconds,Agent infrastructure / AI devops,1,for agents,,,,,,https://wintheminute.com/
+Do AIs get "Who wants to be hired?" authors wrong?,,AI-native back office,1,erp,,,,,,https://humandex.ai/hn
+Robotype,visual touch typing tutor,Physical AI / robotics economics,1,robot,,,,,,https://robotype.vercel.app/
+Aviran,Turn client docs and calls into integration plans for FDEs,AI-native back office,1,erp,,,,,,https://public.aviran.dev/sign-in
+Secure email infra for AI agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://blueping.dev/
+Glass MCP 2.0, with headless support for all platforms,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/fixed-width/glass
+Add opencommerce to Muse and get Cyber Monday deals in seconds,,Agent infrastructure / AI devops,1,for agents,,,,,,https://try.opencommerce.sh
+I built a shared drive that runs web apps,,Agent infrastructure / AI devops,1,for agents,,,,,,https://www.usefolio.ai
+Inkling,rs; a Rust and Metal inference engine for Inkling-2-Mini,Compute & energy scarcity,1,inference,,,,,,https://github.com/MrPrinceRawat/inkling-rs
+macOS,style QoS for the Linux desktop,Vertical AI-native operating systems,1,os for,,,,,,https://github.com/dipankar/lindesk
+Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool),,Agent security & identity,1,compliance,,,,,,https://keen.cloud
+Sibuna,A FOSS easy clustered load balancer to protect from AI bots,AI-native back office,1,erp,,,,,,https://github.com/insanai/sibuna
+Teaching agents your secure development practices over MCP,,Agent infrastructure / AI devops,1,for agents,,,,,,https://zeroquarry.com/research/skills-over-mcp/
 AI data centers are becoming harder to build, and neoclouds are feeling it,⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run; and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T,Compute & energy scarcity,1,data center,,,,,,https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/
-Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
-Felicis leads $7.5M bet on Unsiloed AI to make enterprise documents usable by AI agents,With a team of just seven; Unsiloed AI plans to compete with tech giants and specialized startups in the crowded AI document-processing market.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/felicis-leads-7-5m-bet-on-unsiloed-ai-to-make-enterprise-documents-usable-by-ai-agents/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
 Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
 Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board,A new report claims Sequoia's recent changes undo the legacy of the firm's former steward.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/
