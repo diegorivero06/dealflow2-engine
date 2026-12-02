@@ -1,21 +1,23 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Nylon Robotics SDK (Baremetal on Pi, Linux,Free),Physical AI / robotics economics,2,robot|robotics,,,,,,https://nylon.grandtheorem.com/
-I was hired by an AI agent to make a website,,Vertical AI-native operating systems,1,hotel,,,,,,https://agentlayover.io
-Business potential in being the necessary middleman,,AI-native back office,1,erp,,,,,,https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44
-A play,money BTC prediction market that resolves every 60 seconds,Agent infrastructure / AI devops,1,for agents,,,,,,https://wintheminute.com/
-Do AIs get "Who wants to be hired?" authors wrong?,,AI-native back office,1,erp,,,,,,https://humandex.ai/hn
-Robotype,visual touch typing tutor,Physical AI / robotics economics,1,robot,,,,,,https://robotype.vercel.app/
-Aviran,Turn client docs and calls into integration plans for FDEs,AI-native back office,1,erp,,,,,,https://public.aviran.dev/sign-in
-Secure email infra for AI agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://blueping.dev/
-Glass MCP 2.0, with headless support for all platforms,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/fixed-width/glass
-Add opencommerce to Muse and get Cyber Monday deals in seconds,,Agent infrastructure / AI devops,1,for agents,,,,,,https://try.opencommerce.sh
-I built a shared drive that runs web apps,,Agent infrastructure / AI devops,1,for agents,,,,,,https://www.usefolio.ai
-Inkling,rs; a Rust and Metal inference engine for Inkling-2-Mini,Compute & energy scarcity,1,inference,,,,,,https://github.com/MrPrinceRawat/inkling-rs
-macOS,style QoS for the Linux desktop,Vertical AI-native operating systems,1,os for,,,,,,https://github.com/dipankar/lindesk
-Keen, the Key Evidence Engine (Open Source ISMS/GRC Tool),,Agent security & identity,1,compliance,,,,,,https://keen.cloud
-Sibuna,A FOSS easy clustered load balancer to protect from AI bots,AI-native back office,1,erp,,,,,,https://github.com/insanai/sibuna
-Teaching agents your secure development practices over MCP,,Agent infrastructure / AI devops,1,for agents,,,,,,https://zeroquarry.com/research/skills-over-mcp/
+SideQuest,Let your AI agent hire a real person for real-world tasks,Physical AI / robotics economics,2,robot|humanoid,,,,,,https://sidequestpays.com/
+Dial of Doom,AI predictions about the future,Physical AI / robotics economics,2,robot|robotics,,,,,,https://dialofdoom.com/
+Troupekit, Rust Framework for Agents That Resume After a Crash,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/ChaoticQubit/troupekit
+Agentsite, Websites for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://twitter.com/mathewpregasen/status/2127857325071577216
+Yoink,Android app; download media; preserve messages; verifiy claims,Financial-services decision infrastructure,1,claims,,,,,,https://yoink.frankoge.com
+Ways of Working = tips for teamwork in global groups and cultures,,AI-native back office,1,erp,,,,,,https://news.ycombinator.com/item?id=50725137
+BannedWhere,scan a US food barcode; see what Europe (EU) bans in it,Contrarian consumer,1,consumer,,,,,,https://bannedwhere.com
+DevProjex,MCP code search for agents; 40% fewer tokens than Repomix,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/Avazbek22/DevProjex
+LLM-security-pipeline,Async; Redis-backed LLM guards for multi-pod,Defense-tech & autonomous systems,1,defense,,,,,,https://pypi.org/project/llm-security-pipeline/
+GitDB,Git service for agents 65% of token saving,Agent infrastructure / AI devops,1,for agents,,,,,,https://gitdb.net
+Pepper,Chat rooms for agents and people,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/Vycari/pepper-cli
+Qualia: real, creative autoresearch agents and 50 free GPU,hours,Compute & energy scarcity,1,gpu hours,,,,,,https://news.ycombinator.com/item?id=50718595
+DecisionX,An inference benchmark for Decision Models,Compute & energy scarcity,1,inference,,,,,,https://github.com/SemiAnalysisAI/InferenceX/pull/5304
+The Math Fell,a ledger of AI claims to have solved math problems,Financial-services decision infrastructure,1,claims,,,,,,https://mathfell.com
+Big News Day,a news site that catalogs talking points like folktales,Compute & energy scarcity,1,data center,,,,,,https://bignews.day/motifs
+GoModel,an open-source AI gateway – LiteLLM alternative,AI-native back office,1,erp,,,,,,https://gomodel.enterpilot.io/
+Condr,Tmux-like orchestration for coding agents; with a native GUI,Agent infrastructure / AI devops,1,orchestration,,,,,,https://github.com/condrdev/condr
+Automata Mono, a fork of Roboto Mono with redrawn glyphs,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/nanxstats/automata-mono
 AI data centers are becoming harder to build, and neoclouds are feeling it,⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run; and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T,Compute & energy scarcity,1,data center,,,,,,https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
 Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
