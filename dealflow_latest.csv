@@ -1,24 +1,15 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-SideQuest,Let your AI agent hire a real person for real-world tasks,Physical AI / robotics economics,2,robot|humanoid,,,,,,https://sidequestpays.com/
-Dial of Doom,AI predictions about the future,Physical AI / robotics economics,2,robot|robotics,,,,,,https://dialofdoom.com/
-Troupekit, Rust Framework for Agents That Resume After a Crash,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/ChaoticQubit/troupekit
-Agentsite, Websites for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://twitter.com/mathewpregasen/status/2127857325071577216
-Yoink,Android app; download media; preserve messages; verifiy claims,Financial-services decision infrastructure,1,claims,,,,,,https://yoink.frankoge.com
-Ways of Working = tips for teamwork in global groups and cultures,,AI-native back office,1,erp,,,,,,https://news.ycombinator.com/item?id=50725137
-BannedWhere,scan a US food barcode; see what Europe (EU) bans in it,Contrarian consumer,1,consumer,,,,,,https://bannedwhere.com
-DevProjex,MCP code search for agents; 40% fewer tokens than Repomix,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/Avazbek22/DevProjex
-LLM-security-pipeline,Async; Redis-backed LLM guards for multi-pod,Defense-tech & autonomous systems,1,defense,,,,,,https://pypi.org/project/llm-security-pipeline/
-GitDB,Git service for agents 65% of token saving,Agent infrastructure / AI devops,1,for agents,,,,,,https://gitdb.net
-Pepper,Chat rooms for agents and people,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/Vycari/pepper-cli
-Qualia: real, creative autoresearch agents and 50 free GPU,hours,Compute & energy scarcity,1,gpu hours,,,,,,https://news.ycombinator.com/item?id=50718595
-DecisionX,An inference benchmark for Decision Models,Compute & energy scarcity,1,inference,,,,,,https://github.com/SemiAnalysisAI/InferenceX/pull/5304
-The Math Fell,a ledger of AI claims to have solved math problems,Financial-services decision infrastructure,1,claims,,,,,,https://mathfell.com
-Big News Day,a news site that catalogs talking points like folktales,Compute & energy scarcity,1,data center,,,,,,https://bignews.day/motifs
-GoModel,an open-source AI gateway – LiteLLM alternative,AI-native back office,1,erp,,,,,,https://gomodel.enterpilot.io/
-Condr,Tmux-like orchestration for coding agents; with a native GUI,Agent infrastructure / AI devops,1,orchestration,,,,,,https://github.com/condrdev/condr
-Automata Mono, a fork of Roboto Mono with redrawn glyphs,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/nanxstats/automata-mono
-AI data centers are becoming harder to build, and neoclouds are feeling it,⁠Nvidia has made clear⁠ it won&#8217;t backstop an AI data center until it&#8217;s nearly ready to run; and that&#8217;s landing just as neoclouds report construction delays and more expensive debt. T,Compute & energy scarcity,1,data center,,,,,,https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/
+EtherPK Markdown Notes now has native apps,,AI-native back office,1,erp,,,,,,https://docs.etherpk.com/running-etherpk-on-your-own-computer
+I built a video editor for agents to automate making good content,,Agent infrastructure / AI devops,1,for agents,,,,,,https://darkstud.io/
+Vibefield, a zooming user interface for LLMs,,AI-native back office,1,erp,,,,,,https://www.vibefield.ai
+Sibuna a FOSS server for post,quantum cryptography for legacy systems,AI-native back office,1,erp,,,,,,https://github.com/insanai/sibuna
+PiPiTi. Pi coding agent in your PowerPoint task,pane,AI-native back office,1,erp,,,,,,https://codefloe.com/yeikoff/pipiti
+Resident,another Local LLM app (that tries not to suck),Compute & energy scarcity,1,inference,,,,,,https://getresident.app
+A terminal simulator of free,trial abuse against a sample app,AI-native back office,1,erp,,,,,,https://github.com/SignalGate/signalgate-playground
+Saucecheck, a menu scanner that ranks every dish for your diet goal,,Vertical AI-native operating systems,1,restaurant,,,,,,https://apps.apple.com/us/app/saucecheck-menu-scanner/id6831104209
+Open,source governance gateway for MCP tool servers,Agent security & identity,1,governance,,,,,,https://github.com/controlisai/recall-mcp-gateway
+AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend,AI has swooped into the legal industry in a major way. And now AI law firm Manifest; which raised a Series A in April; has bought a 14-year-old; established New York law firm.,AI-native back office,1,law firm,,,,,,https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
 Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
 Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board,A new report claims Sequoia's recent changes undo the legacy of the firm's former steward.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/
