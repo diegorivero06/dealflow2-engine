@@ -1,21 +1,15 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
+Howsure,how many robot tests are enough to trust the result?,Physical AI / robotics economics,1,robot,,,,,,https://github.com/elanklatif-boop/howsure
+GitVolt 2.0, rewritten using GPUI for massive performance improvements,,Defense-tech & autonomous systems,1,swarm,,,,,,https://gitvolt.com/
+An Interpretability CTF,,AI-native back office,1,erp,,,,,,https://sarhaangulati.com/squirrel/
+Eff, Spotify. Stream the music you own, anywhere.,,Contrarian consumer,1,career,,,,,,https://losslesslocker.com/
 QED Codex,index of human and AI informalizations of Lean proofs,AI-native back office,1,erp,,,,,,https://qedcodex.org/
 Bellswithfriends.com,,Physical AI / robotics economics,1,robot,,,,,,https://bellswithfriends.com
 MCP Console,A sandboxed; polyglot REPL for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/posit-dev/mcp-console
 Multiline Cursor Code Block Editing in Markdown with EtherPK,,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/multiline-cursor-code-block-editing-in-markdown-with-etherpk
 I wrote a (free) book on Quantum Computing for Software Engineers,,Contrarian consumer,1,gaming,,,,,,https://leanpub.com/quantum-computing-for-software-engineers
 TabBench,benchmark for Linux runtimes in the browser,AI-native back office,1,erp,,,,,,https://github.com/leaningtech/tabbench
-Interactive Apps in Your Markdown Notes (EtherPK),,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/interactive-apps-in-your-markdown-notes
-Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly,,Compute & energy scarcity,1,inference,,,,,,https://inferencejungle.com/
-Melon,an open-source browser with agent orchestration and remote dev,Agent infrastructure / AI devops,1,orchestration,,,,,,https://melon.surf/
-Acceptance Engineering,Warehouse handoff in a synthetic test,Physical AI / robotics economics,1,warehouse,,,,,,https://illaa.ai/workflow-verification/
-CarbonSwarm,AI agents claim and check carbon-capture accounting tasks,Defense-tech & autonomous systems,1,swarm,,,,,,https://carbonswarm.dakota-lock.chatgpt.site/
-DNey Guard,Catch sensitive data before it goes to ChatGPT or Claude,Agent security & identity,1,compliance,,,,,,https://github.com/gkasinath2020/dney-guard-chrome
-A map of 17.000 projects on HN since 2021,,Defense-tech & autonomous systems,1,swarm,,,,,,https://looz.togoder.click/map.html
-Agent Reliability Forensics,a stdlib watchdog for silent LLM failures,AI-native back office,1,erp,,,,,,https://github.com/derbaroser-eng/agent-reliability-forensics
-Privacy,first scam protection for Chrome,AI-native back office,1,erp,,,,,,https://scamshieldapp.ai/
-3,5x faster inference for computer vision models; fastforks,Compute & energy scarcity,1,inference,,,,,,https://github.com/kleinicke/fastforks
 Inference startup Baseten raises $3B at $30B valuation,This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.,Compute & energy scarcity,1,inference,,,,,,https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
 AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend,AI has swooped into the legal industry in a major way. And now AI law firm Manifest; which raised a Series A in April; has bought a 14-year-old; established New York law firm.,AI-native back office,1,law firm,,,,,,https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
