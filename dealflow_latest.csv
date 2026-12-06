@@ -1,15 +1,11 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
+Brood Agent,A code-mode RLM harness built on Elixir,Defense-tech & autonomous systems,1,swarm,,,,,,https://broodagent.com/
+Revere,early warnings from silent security fixes in NPM packages,AI-native back office,1,erp,,,,,,https://revereintel.com/
+First,Day Reset,Contrarian consumer,1,career,,,,,,https://inflectionpoint.me/reset/
+Mu,A self hosted personal workspace,Contrarian consumer,1,learning app,,,,,,https://micro.mu?v=2.23.0
 Howsure,how many robot tests are enough to trust the result?,Physical AI / robotics economics,1,robot,,,,,,https://github.com/elanklatif-boop/howsure
 GitVolt 2.0, rewritten using GPUI for massive performance improvements,,Defense-tech & autonomous systems,1,swarm,,,,,,https://gitvolt.com/
-An Interpretability CTF,,AI-native back office,1,erp,,,,,,https://sarhaangulati.com/squirrel/
-Eff, Spotify. Stream the music you own, anywhere.,,Contrarian consumer,1,career,,,,,,https://losslesslocker.com/
-QED Codex,index of human and AI informalizations of Lean proofs,AI-native back office,1,erp,,,,,,https://qedcodex.org/
-Bellswithfriends.com,,Physical AI / robotics economics,1,robot,,,,,,https://bellswithfriends.com
-MCP Console,A sandboxed; polyglot REPL for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/posit-dev/mcp-console
-Multiline Cursor Code Block Editing in Markdown with EtherPK,,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/multiline-cursor-code-block-editing-in-markdown-with-etherpk
-I wrote a (free) book on Quantum Computing for Software Engineers,,Contrarian consumer,1,gaming,,,,,,https://leanpub.com/quantum-computing-for-software-engineers
-TabBench,benchmark for Linux runtimes in the browser,AI-native back office,1,erp,,,,,,https://github.com/leaningtech/tabbench
 Inference startup Baseten raises $3B at $30B valuation,This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.,Compute & energy scarcity,1,inference,,,,,,https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
 AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend,AI has swooped into the legal industry in a major way. And now AI law firm Manifest; which raised a Series A in April; has bought a 14-year-old; established New York law firm.,AI-native back office,1,law firm,,,,,,https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
