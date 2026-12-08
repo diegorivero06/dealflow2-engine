@@ -1,11 +1,16 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Brood Agent,A code-mode RLM harness built on Elixir,Defense-tech & autonomous systems,1,swarm,,,,,,https://broodagent.com/
-Revere,early warnings from silent security fixes in NPM packages,AI-native back office,1,erp,,,,,,https://revereintel.com/
-First,Day Reset,Contrarian consumer,1,career,,,,,,https://inflectionpoint.me/reset/
-Mu,A self hosted personal workspace,Contrarian consumer,1,learning app,,,,,,https://micro.mu?v=2.23.0
-Howsure,how many robot tests are enough to trust the result?,Physical AI / robotics economics,1,robot,,,,,,https://github.com/elanklatif-boop/howsure
-GitVolt 2.0, rewritten using GPUI for massive performance improvements,,Defense-tech & autonomous systems,1,swarm,,,,,,https://gitvolt.com/
+Widget Remote for Roku,,AI-native back office,1,erp,,,,,,https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991
+Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs,,Agent infrastructure / AI devops,1,orchestration,,,,,,https://github.com/EveningStudy/verre
+Word of Model, a review site for agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://word-of-model.com/
+Neon built and deployed a drone SIM game from my phone in one,shot,Defense-tech & autonomous systems,1,drone,,,,,,https://drone.42loop.com/
+Goodgroup,understand how your founding team can work best together,Contrarian consumer,1,consumer,,,,,,https://goodgroup.team/
+Plasmite 2.0,Schemaless IPC for agent swarms and small devices,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/sandover/plasmite
+Onlinecompiler.io, an API that runs and judges code in 46 languages,,AI-native back office,1,erp,,,,,,https://onlinecompiler.io/docs
+IndexerPro,I got tired of backlinks never getting crawled,AI-native back office,1,erp,,,,,,https://indexerpro.net
+Rama Fingerprinting of HTTP, TLS, QUIC and IP,,AI-native back office,1,erp,,,,,,https://fp.ramaproxy.org/consent
+All-in-1-swarm,12 model providers inside Antigravity's /swarm,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/MaxInGaussian/all-in-1-swarm
+RouteTwelve,Share directions the way you would in person,Vertical AI-native operating systems,1,hotel,,,,,,https://route12.app/
 Inference startup Baseten raises $3B at $30B valuation,This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.,Compute & energy scarcity,1,inference,,,,,,https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
 AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend,AI has swooped into the legal industry in a major way. And now AI law firm Manifest; which raised a Series A in April; has bought a 14-year-old; established New York law firm.,AI-native back office,1,law firm,,,,,,https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
