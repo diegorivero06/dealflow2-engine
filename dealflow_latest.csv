@@ -1,16 +1,25 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Batchplan,plan many robot arms at once; on GPUs without CUDA,Physical AI / robotics economics,1,robot,,,,,,https://github.com/natsuku-lab/batchplan
-Plasmite 2.0,Schemaless IPC for agent swarms and small devices,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/sandover/plasmite
-Extry, independent newsletters, blogs and webcomics sorted by topic,,Physical AI / robotics economics,1,robot,,,,,,https://extry.ai
-Crewtavo,An open-source; self-hosted alternative to Jobber,Vertical AI-native operating systems,1,field service,,,,,,https://crewtavo.com/
-Taiji OS,A lightweight operating system for AI agents,Vertical AI-native operating systems,1,operating system for,,,,,,https://taiji-os.huggingai.cn/#browser
-Hydor, keep your agents' memory when you switch models,,AI-native back office,1,agent-native,,,,,,https://github.com/algoprog/hydor
-Live view of VRAM on GeForce 2 during language model inference,,Compute & energy scarcity,1,inference,,,,,,https://www.mikeayles.com/geforce2llm/
+Isaac SIM game for learning robot policy,,Physical AI / robotics economics,2,robot|robot policy,,,,,,https://isaacquadron.dev
+Llmutils,Unix Coreutils for LLMs in Rust,Agent infrastructure / AI devops,1,orchestration,,,,,,https://github.com/Fohlen/llmutils
+Checking 804 US data centers against permits (25 claim 3x+ MW),,Compute & energy scarcity,1,data center,,,,,,https://wattlas.io/reports/phantom-mw-2026/
+Cinema Production Environment for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/usehoplite/cine3
+PalmOS.css,a faithful CSS recreation of the Palm OS for web,Vertical AI-native operating systems,1,os for,,,,,,https://johnnywon.github.io/palmOS.css/duo/
+Detour,Free open-source SSH/SFTP client for Teams,Agent infrastructure / AI devops,1,for agents,,,,,,https://detourssh.com/
+Simple materialization over sessions beats complicate memory for agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/cocoindex-io/cocomem
+An open database of 1,300 AI benchmarks for LLMs, agents and robots,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/FrontierMiningLab/awesome-ai-benchmarks
+Needle Live Monitors, a benchmark for real,time tracking of web topics,AI-native back office,1,erp,,,,,,https://github.com/keenableai/needle-live-monitors
+ElixiCAD,Turn a 2D floor plan into a constructible 3D building,Compute & energy scarcity,1,inference,,,,,,https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly
+HimitsuShell,Embedded Shell Interpreter for Script Protection,AI-native back office,1,erp,,,,,,https://github.com/HimitsuShell/HimitsuShell
+Agentbook, a Social Network for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://useagentbook.com
+Formal,Counterexamples and Lean 4 proofs of any code; for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://yamafaktory.github.io/formal/
+Trio, realtime,native inference engine for live models,Compute & energy scarcity,1,inference,,,,,,https://github.com/triody-ai/trio
+Mapping official rent data for the US and globally, back to 2006,,Contrarian consumer,1,consumer,,,,,,https://seek.rent
+FolioWiki,LLM wiki in Git with real-time editing and MCP for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/evergreen-it-dev/folio
+Spaced Repetition in EtherPK,Learning from Flashcards from Your Notes,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/spaced-repetition-in-etherpk-learning-from-flashcards-from-your-own-notes
 Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round,Mecka; which sells data to AI labs that helps them better design models that run robots; is on a fundraising tear.,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
+Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M,Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT; rather than relying on thi,Vertical AI-native operating systems,1,restaurant,,,,,,https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
-Inference startup Baseten raises $3B at $30B valuation,This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.,Compute & energy scarcity,1,inference,,,,,,https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/
-AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend,AI has swooped into the legal industry in a major way. And now AI law firm Manifest; which raised a Series A in April; has bought a 14-year-old; established New York law firm.,AI-native back office,1,law firm,,,,,,https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
 Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
 Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board,A new report claims Sequoia's recent changes undo the legacy of the firm's former steward.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/
