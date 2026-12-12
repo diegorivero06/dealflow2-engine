@@ -1,22 +1,23 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Isaac SIM game for learning robot policy,,Physical AI / robotics economics,2,robot|robot policy,,,,,,https://isaacquadron.dev
+Koopman Edge Shield,L7 DDoS Defense on a Jetson Nano,Defense-tech & autonomous systems,1,defense,,,,,,https://lab.bangsaenai.com
+Triarchal Democracy,open-source governance with a public record,Agent security & identity,1,governance,,,,,,https://github.com/triarchal-democracy/triarchal-democracy
+Box2D v3 fluids via liquidfun in WASM SIMD and workers,,Contrarian consumer,1,gaming,,,,,,https://birchlabs.co.uk/mizuha-cosmos/
+I audited 100 top domains' robots.txt and /llms.txt (CSV, script),,Physical AI / robotics economics,1,robot,,,,,,https://www.nitroserp.com/blog/ai-crawler-robots-txt-llms-txt-adoption-study-2026
+Kavero Studio,Open-source design canvas where you own everything,Compute & energy scarcity,1,inference,,,,,,https://github.com/Arnob1998/Kavero-Studio
+Local agent memory that learns from agent trajectories, in Rust,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/A79-ai/ampup-memory
+OpenBotPolice,Make sure your agents stay aligned,Financial-services decision infrastructure,1,claims,,,,,,https://github.com/stoyan-stoyanov/openbotpolice
+Respectfully,Real-time 7-language comeback interpreter for iOS,AI-native back office,1,erp,,,,,,https://speakrespectfully.com/
+Sublock: Concept,Pair Activation Steering for Deception Reduction in AI,AI-native back office,1,erp,,,,,,https://github.com/ramongougis/sublock
+I built a better search for used mountain bikes on eBay UK,,Physical AI / robotics economics,1,robot,,,,,,https://nobbly.uk
+Multi,Mic Audio Mixing Benchmark,Agent infrastructure / AI devops,1,for agents,,,,,,https://continuo.fm/benchmark/
+Qeep,I built an AI framework in Go and spent 75% of it testing,Compute & energy scarcity,1,inference,,,,,,https://news.ycombinator.com/item?id=50854032
+Mirabase,Dropbox for Agents is now open source,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/mirabase/mirabase
 Llmutils,Unix Coreutils for LLMs in Rust,Agent infrastructure / AI devops,1,orchestration,,,,,,https://github.com/Fohlen/llmutils
 Checking 804 US data centers against permits (25 claim 3x+ MW),,Compute & energy scarcity,1,data center,,,,,,https://wattlas.io/reports/phantom-mw-2026/
 Cinema Production Environment for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/usehoplite/cine3
 PalmOS.css,a faithful CSS recreation of the Palm OS for web,Vertical AI-native operating systems,1,os for,,,,,,https://johnnywon.github.io/palmOS.css/duo/
 Detour,Free open-source SSH/SFTP client for Teams,Agent infrastructure / AI devops,1,for agents,,,,,,https://detourssh.com/
-Simple materialization over sessions beats complicate memory for agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/cocoindex-io/cocomem
-An open database of 1,300 AI benchmarks for LLMs, agents and robots,,Physical AI / robotics economics,1,robot,,,,,,https://github.com/FrontierMiningLab/awesome-ai-benchmarks
-Needle Live Monitors, a benchmark for real,time tracking of web topics,AI-native back office,1,erp,,,,,,https://github.com/keenableai/needle-live-monitors
-ElixiCAD,Turn a 2D floor plan into a constructible 3D building,Compute & energy scarcity,1,inference,,,,,,https://elixicad.realised.io/projects/f3d2b13e-431c-4a8b-92d2-92dbe7571f35?tab=assembly
-HimitsuShell,Embedded Shell Interpreter for Script Protection,AI-native back office,1,erp,,,,,,https://github.com/HimitsuShell/HimitsuShell
-Agentbook, a Social Network for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://useagentbook.com
-Formal,Counterexamples and Lean 4 proofs of any code; for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://yamafaktory.github.io/formal/
-Trio, realtime,native inference engine for live models,Compute & energy scarcity,1,inference,,,,,,https://github.com/triody-ai/trio
-Mapping official rent data for the US and globally, back to 2006,,Contrarian consumer,1,consumer,,,,,,https://seek.rent
-FolioWiki,LLM wiki in Git with real-time editing and MCP for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/evergreen-it-dev/folio
-Spaced Repetition in EtherPK,Learning from Flashcards from Your Notes,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/spaced-repetition-in-etherpk-learning-from-flashcards-from-your-own-notes
 Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round,Mecka; which sells data to AI labs that helps them better design models that run robots; is on a fundraising tear.,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
 Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M,Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT; rather than relying on thi,Vertical AI-native operating systems,1,restaurant,,,,,,https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/
