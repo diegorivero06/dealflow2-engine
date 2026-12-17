@@ -1,18 +1,23 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-CaratRank,Find the Cheapest Diamond,Contrarian consumer,1,consumer,,,,,,https://caratrank.com/
-Take over your agent's headless Chrome when it gets stuck,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/Screenleap/screenleap-agent
-I cloned a restaurant ERP in two days. I have absolutely no use for it,,AI-native back office,1,erp,,,,,,https://restaurant.typeser.com
-Formal,Counterexamples and Lean 4 proofs of any code; for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://yamafaktory.github.io/formal/
-We scanned 40k YouTube videos for dead affiliate links,,Vertical AI-native operating systems,1,os for,,,,,,https://creatorping.online/leaderboard
-Helio,Low-latency game/desktop streaming over post-quantum WireGuard,Contrarian consumer,1,gaming,,,,,,https://helio.mihaicristian.dev/
-Compare Prices and ETAS on DoorDash / Uber Eats / Grubhub,,Vertical AI-native operating systems,1,restaurant,,,,,,https://www.eatfooze.com/
-Rendermate,Headless cloud video editing and rendering for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://rendermate.com
-Markdown Based Mind Maps in EtherPK,,AI-native back office,1,erp,,,,,,https://blog.etherpk.com/markdown-based-mind-maps-in-etherpk
-AI-Swarms,Connect local LLMs across locations into one network,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/rainer-sharp/Ai-Swarms.net
-I vibesweighted an AI with GPT,6.3 Astra,AI-native back office,1,erp,,,,,,https://github.com/MatteoRaso/Vibesweighting/tree/master
-Zero,Dependency 60 FPS WebGL2 GPU Liquidity Heatmap for Hyperliquid L2,Compute & energy scarcity,1,liquidity,,,,,,https://velqiris-acquisition.netlify.app/heatmap.html
-WP Careers, every WordPress job read each morning, with an MCP server,,Contrarian consumer,1,career,,,,,,https://wp-careers.com/
+Credroster,Self hosted governance solution for secrets,Agent security & identity,2,compliance|governance,,,,,,https://credroster.io/
+VDWT: a block,free wavelet video codec that is designed for hw accel,Physical AI / robotics economics,1,robot,,,,,,https://github.com/niko3x/vdwt
+Sudoer,a Vim-first IDE built around agent CLIs and actor-driven flows,Agent infrastructure / AI devops,1,token spend,,,,,,https://coderats.llc/
+Jotlee,AI-powered career toolkit,Contrarian consumer,1,career,,,,,,https://www.jotlee.ai/
+Staynearer,find hotel within walking distance to a venue,Vertical AI-native operating systems,1,hotel,,,,,,https://staynearer.com/
+I built a tool to help Shopify stores sell slow,moving inventory,Physical AI / robotics economics,1,warehouse,,,,,,https://stockgone.app/
+Control a swarm of cats with a laser pointer,,Defense-tech & autonomous systems,1,swarm,,,,,,https://lab.specr.net/hamelin-cats/
+GTFS.media,Open-source live displays; maps; and schedules; from GTFS,AI-native back office,1,erp,,,,,,https://gtfs.media/
+Dockazor,a Mac app to run coding agents in parallel,Agent infrastructure / AI devops,1,orchestration,,,,,,https://www.dockazor.com/
+Chayan,jobs read straight from company career pages (133 countries),Contrarian consumer,1,career,,,,,,https://getchayan.com/
+UMI-101,Teach a low-cost robot arm new tasks using only a camera,Physical AI / robotics economics,1,robot,,,,,,https://github.com/walterjansma/umi-101
+Peak, autoresearch for your pull requests,,Compute & energy scarcity,1,inference,,,,,,https://peak.unfoldml.com/
+ParfumTracker,Track fragrance prices across the US and pay less,Compute & energy scarcity,1,inference,,,,,,https://parfumtracker.app/en
+New Day,open-source ERP built for AI agents; deterministic ledger,AI-native back office,1,erp,,,,,,https://github.com/integrated-ee/newday-erp
+AgentOps-10D,10d production multi-agent swarm telemetry (30.9k rows),Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/BlackBadHope/agentops-10d
+CollectivvsA, an open,source E2EE tool for early workplace organizing,AI-native back office,1,erp,,,,,,https://collectivvsa.com/
+Rustty Rabbit,a Rust message broker for RabbitMQ clients,Contrarian consumer,1,consumer,,,,,,https://rmq.digitalxero.dev/
+German 4B Modell Beats Fable/Astra on Perplexity Browsersafe Benchmark,,AI-native back office,1,erp,,,,,,https://browsesafe.perplexity.ai/leaderboard/
 Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round,Mecka; which sells data to AI labs that helps them better design models that run robots; is on a fundraising tear.,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/
 Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
 Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
