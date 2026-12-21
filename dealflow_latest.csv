@@ -1,18 +1,19 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Monetize Robotics Data,,Physical AI / robotics economics,2,robot|robotics,,,,,,https://tyne.one/monetize-robotics-data
-Nebula,an embeddable MicroVM and container runtime for desktop apps,Contrarian consumer,2,gaming|career,,,,,,https://github.com/Flux159/nebula
-Eyro.ai,Open Robotics and Physics-AI Data Index,Physical AI / robotics economics,2,robot|robotics,,,,,,https://github.com/samarkandiy/eyro.ai
-Supreme Lead,a starter pack for AI agents,Agent security & identity,1,vulnerabilities,,,,,,https://github.com/Techcatchers/Supreme-Lead
-Memoria,An agent-native second brain; stored in Git,AI-native back office,1,agent-native,,,,,,https://news.ycombinator.com/item?id=50976393
-Agent Harness for Mobile App Back Ends, Open Source,,Contrarian consumer,1,consumer,,,,,,https://github.com/odtboun/app-harness
-Addrbench, a Geocoder Benchmark,,Financial-services decision infrastructure,1,claims,,,,,,https://github.com/andyfowler/addrbench
-A terminal,native lore game (2026 AI); written in Rust+ratatui,Agent security & identity,1,vulnerabilities,,,,,,https://gitlab.com/snipedbywifi/trawminal
-A Gym for Our Brains,,Physical AI / robotics economics,1,physical labor,,,,,,https://thebackpage.vercel.app/
-Pieria,Open-source museum art for any screen; no subscription,AI-native back office,1,erp,,,,,,https://github.com/pieria-art/Pieria
-PlayStation and Xbox remote gaming in the web browser,,Contrarian consumer,1,gaming,,,,,,https://warpdesk.app/console
-Breach,a social media platform for humpback whales,AI-native back office,1,erp,,,,,,https://breach.blue
-Control AI agents on your Mac with iPhone,,Agent infrastructure / AI devops,1,for agents,,,,,,https://www.macremote.io
+Moonshi,A Model Trained for Writing,Physical AI / robotics economics,1,robot,,,,,,https://moonshi.ink/
+A calendar for NBA games where career milestones will likely happen,,Contrarian consumer,1,career,,,,,,https://record-book.com/watch/
+Tiny-Grounder,Efficient cross-platform computer use for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/nhestrompia/tiny-grounder
+SwarmCNS,A Central Nervous System for Swarms of Agents,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/swarmcns/swarmcns
+FirstLaw,Red-teaming robot AI in simulation. Some gave a kid a knife,Physical AI / robotics economics,1,robot,,,,,,https://github.com/matank001/firstlaw
+Orb,A decentralized agent that replicates itself by mitosis,AI-native back office,1,erp,,,,,,https://github.com/OrdalieTech/orb
+Listen to your Spotify via YouTube videos,,Vertical AI-native operating systems,1,os for,,,,,,https://tv.ope.cool/
+ApexHierarchy,Sourced exec career; board and legal timelines (~$5/mo),Contrarian consumer,1,career,,,,,,https://apexhierarchy.com
+Olivares AI, a Linux server for all the AI and local models,,Agent security & identity,1,compliance,,,,,,https://olivares.ai/
+Harkstar,Event analytics and push notifications in one product,AI-native back office,1,erp,,,,,,https://harkstar.com/
+We built a multiplayer party game in one week using AI agents,,Agent infrastructure / AI devops,1,orchestration,,,,,,https://playwinterpost.com/
+Tree of Life, from Archaeon to Humanoids,,Physical AI / robotics economics,1,humanoid,,,,,,https://tree.learntosolveit.com/
+A low,cost Frame.io replacement; pay-by-use (and the Future of SaaS),Contrarian consumer,1,consumer,,,,,,https://news.ycombinator.com/item?id=50983673
+Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt,,AI-native back office,1,erp,,,,,,https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md
 Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
 Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
 Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
