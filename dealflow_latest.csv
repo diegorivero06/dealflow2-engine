@@ -1,21 +1,19 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
+Execution Tracing for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://twitter.com/bashtwigs/status/2135405010015953311
+Office Kit, open source SDKs to read, render, and edit Office files,,AI-native back office,1,erp,,,,,,https://www.extend.ai/officekit
+InfiniteGPU: Run a single big LLM across multiple consumer PC,,Contrarian consumer,1,consumer,,,,,,https://www.infinite-gpu.scalerize.fr/
+Provably Safe Bash for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/lucash-org/lucash
+CodeExplorer,Local Rust architecture graph,AI-native back office,1,erp,,,,,,https://github.com/vmikhailov/code-explorer
+Causiva Check,detects claims that do not match their sources,Financial-services decision infrastructure,1,claims,,,,,,https://github.com/spanflux/causiva-check
+Local,first browser validators and TypeScript kits for EU compliance,Agent security & identity,1,compliance,,,,,,https://eu.arif.sh/
+LogEateries,London restaurant/pub/cafe log built on UK FSA data,Vertical AI-native operating systems,1,restaurant,,,,,,https://logeateries.com/
+Robot Arm Operations,A self-evolving AI organization for the SO-101,Physical AI / robotics economics,1,robot,,,,,,https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md
+I built Taper, a parametric 3D modeling engine and language for agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/kaitoi-labs/taper
+I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM,,Compute & energy scarcity,1,inference,,,,,,https://github.com/theogravity/white-whale
 Moonshi,A Model Trained for Writing,Physical AI / robotics economics,1,robot,,,,,,https://moonshi.ink/
 A calendar for NBA games where career milestones will likely happen,,Contrarian consumer,1,career,,,,,,https://record-book.com/watch/
-Tiny-Grounder,Efficient cross-platform computer use for agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/nhestrompia/tiny-grounder
-SwarmCNS,A Central Nervous System for Swarms of Agents,Defense-tech & autonomous systems,1,swarm,,,,,,https://github.com/swarmcns/swarmcns
-FirstLaw,Red-teaming robot AI in simulation. Some gave a kid a knife,Physical AI / robotics economics,1,robot,,,,,,https://github.com/matank001/firstlaw
-Orb,A decentralized agent that replicates itself by mitosis,AI-native back office,1,erp,,,,,,https://github.com/OrdalieTech/orb
-Listen to your Spotify via YouTube videos,,Vertical AI-native operating systems,1,os for,,,,,,https://tv.ope.cool/
-ApexHierarchy,Sourced exec career; board and legal timelines (~$5/mo),Contrarian consumer,1,career,,,,,,https://apexhierarchy.com
-Olivares AI, a Linux server for all the AI and local models,,Agent security & identity,1,compliance,,,,,,https://olivares.ai/
-Harkstar,Event analytics and push notifications in one product,AI-native back office,1,erp,,,,,,https://harkstar.com/
-We built a multiplayer party game in one week using AI agents,,Agent infrastructure / AI devops,1,orchestration,,,,,,https://playwinterpost.com/
-Tree of Life, from Archaeon to Humanoids,,Physical AI / robotics economics,1,humanoid,,,,,,https://tree.learntosolveit.com/
-A low,cost Frame.io replacement; pay-by-use (and the Future of SaaS),Contrarian consumer,1,consumer,,,,,,https://news.ycombinator.com/item?id=50983673
-Proofs as Plans Revisited in Lean: Solving (Part of) Laird's Haunt,,AI-native back office,1,erp,,,,,,https://github.com/jeffshrager/leanhaunt/blob/main/ESSAY.md
 Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
 Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
 Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
-Spend management platform Payhawk announces $280M raise, 2B valuation,Founded in 2018; Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using AI agents.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation/
