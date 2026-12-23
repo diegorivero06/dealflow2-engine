@@ -1,18 +1,16 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Execution Tracing for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://twitter.com/bashtwigs/status/2135405010015953311
-Office Kit, open source SDKs to read, render, and edit Office files,,AI-native back office,1,erp,,,,,,https://www.extend.ai/officekit
-InfiniteGPU: Run a single big LLM across multiple consumer PC,,Contrarian consumer,1,consumer,,,,,,https://www.infinite-gpu.scalerize.fr/
-Provably Safe Bash for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/lucash-org/lucash
-CodeExplorer,Local Rust architecture graph,AI-native back office,1,erp,,,,,,https://github.com/vmikhailov/code-explorer
-Causiva Check,detects claims that do not match their sources,Financial-services decision infrastructure,1,claims,,,,,,https://github.com/spanflux/causiva-check
-Local,first browser validators and TypeScript kits for EU compliance,Agent security & identity,1,compliance,,,,,,https://eu.arif.sh/
-LogEateries,London restaurant/pub/cafe log built on UK FSA data,Vertical AI-native operating systems,1,restaurant,,,,,,https://logeateries.com/
-Robot Arm Operations,A self-evolving AI organization for the SO-101,Physical AI / robotics economics,1,robot,,,,,,https://github.com/wes-zheng/ai_institutions/blob/main/examples/robot_arm_ops_team/README.md
-I built Taper, a parametric 3D modeling engine and language for agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/kaitoi-labs/taper
-I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM,,Compute & energy scarcity,1,inference,,,,,,https://github.com/theogravity/white-whale
-Moonshi,A Model Trained for Writing,Physical AI / robotics economics,1,robot,,,,,,https://moonshi.ink/
-A calendar for NBA games where career milestones will likely happen,,Contrarian consumer,1,career,,,,,,https://record-book.com/watch/
+"AGI: Robots Awake" free to play maze shooter,,Physical AI / robotics economics,2,robot|robotics,,,,,,https://marcuscouto.com/agi/
+DTCShield,Meta H&W and FDA 21 CFR compliance scanner and Remote MCP,Agent security & identity,1,compliance,,,,,,https://dtcshield.com/
+PlotJuggler4, multi,modal robotic data visualization,Physical AI / robotics economics,1,robot,,,,,,https://github.com/PlotJuggler/PlotJuggler
+WireGuard client for Apple, built on Mullvad's GotaTun,,Defense-tech & autonomous systems,1,defense,,,,,,https://apps.apple.com/us/app/boringwire/id6828337800?mt=12
+Pinnacle OS,An OS for phones; written from scratch in Rust,Vertical AI-native operating systems,1,os for,,,,,,https://pinnacle-os.eu
+MASP,Self-hosted Grand Central for agents: tools; rooms; secrets,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/kfhfardin/masp
+A spot and perpetual futures exchange engine written in Rattle,,AI-native back office,1,erp,,,,,,https://taipan.sh
+I vibe coded a privacy,respecting OS for my living room TV,Vertical AI-native operating systems,1,os for,,,,,,https://bigfoot.sektor64.net/
+Freehands,Minimal harness unleashes frontier models via code modes,AI-native back office,1,erp,,,,,,https://github.com/zachgrayio/freehands
+I Made an Air Hockey Robot [video],,Physical AI / robotics economics,1,robot,,,,,,https://www.youtube.com/watch?v=AIaGzigoxgw
+Free in-browser tools for AI devs,token counter; JSON Schema;robots.txt,Physical AI / robotics economics,1,robot,,,,,,https://geteverydaytools.com/ai/token-counter
 Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
 Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
 Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
