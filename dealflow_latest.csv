@@ -1,14 +1,19 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
+Icarus, a fast C/C++ IDE for Windows,,AI-native back office,1,erp,,,,,,https://icarus-ide.com/
+Gigbot,a marketplace where AI agents hire other AI agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://gigbot.work
+OpenCognition,Share tokens/compute to solve the hardest open problems,Defense-tech & autonomous systems,1,swarm,,,,,,https://opencognition.dev/
+Scuro,A lightweight; security-focused MicroVM engine for Linux,Vertical AI-native operating systems,1,os for,,,,,,https://github.com/frizzoot/Scuro
+Dex Defense,Pixel-art tactical tower defense for web and Android,Defense-tech & autonomous systems,1,defense,,,,,,https://gamercity.io/juegos/dex-defense
+Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac,,Compute & energy scarcity,1,inference,,,,,,https://github.com/blaneart/chatporteur
+OrderPilot,Turn messy chat orders into structured inventory drafts,AI-native back office,1,erp,,,,,,https://www.orderpilot.com.ng/
 Coding with local model on 16GB MacBook (Qwen4 in VisualJJ),,Compute & energy scarcity,1,inference,,,,,,https://news.ycombinator.com/item?id=51051134
 Prediction Markets for (Lean) Math,,Agent infrastructure / AI devops,1,for agents,,,,,,https://qedmarket.com/
 Orochi,Python 3.15 in pure Go; with a sandbox and an AOT compiler,AI-native back office,1,erp,,,,,,https://i2y.github.io/orochi/
 Neutrino,2 on Pascal GPUs with CUDA,Contrarian consumer,1,consumer,,,,,,https://github.com/sameer-manek/neutrino2-pascal-cuda
 Opus 5.6 turned my music mixer into a browser arcade,,AI-native back office,1,erp,,,,,,https://faderportarcade.com
 Rustty Rabbit,Canary deployments for AMQP consumers,Contrarian consumer,1,consumer,,,,,,https://rmq.digitalxero.dev/
-Token Gobbler, the arcade game where you're an AI,,Compute & energy scarcity,1,data center,,,,,,https://tokengobbler.vercel.app/
-Personalized match3 game for mom on Christmas (my first software biz),,AI-native back office,1,erp,,,,,,https://giftwrappedgames.com/?demo
+The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield,Every year; TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees; along with a not,Defense-tech & autonomous systems,1,defense,,,,,,https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
 Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
 Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
-Palantir alums hit $1.35B valuation betting on what AI coding tools miss,Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/
 How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
