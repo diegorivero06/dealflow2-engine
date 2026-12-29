@@ -1,22 +1,26 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
-Robocheck,Check and fix the subtask labels in LeRobot robot datasets,Physical AI / robotics economics,2,robot|robotics,,,,,,https://github.com/abhishek0093/robocheck
+Map for data center construction tracking in the US, world and space,,Compute & energy scarcity,1,data center,,,,,,https://groundbroken.com/
+Ixway,OSS AI gateway for coding agents; apps and teams in Elixir,AI-native back office,1,erp,,,,,,https://github.com/Ixway-Labs/ixway
+RelearnCS,Duolingo for C++ to prevent cognitive decline,Contrarian consumer,1,duolingo for,,,,,,https://relearncs.com
+SketchShot,Screen Annotation for Agents,Agent infrastructure / AI devops,1,for agents,,,,,,https://sketchshot.app/
+ZeroRange,A VR shooting range built with Astra 6.3,Defense-tech & autonomous systems,1,drone,,,,,,https://zero.by.vg/
+Substate,Wake an agent whose edits overlap with others,Agent infrastructure / AI devops,1,for agents,,,,,,https://substate.dev/
+PRISM... Covers ads with art instead of blocking them,,Contrarian consumer,1,consumer,,,,,,https://github.com/Boil5602/Prism-by-Entangled
+Gamingcouch.com a year later, party games with phones as controllers,,Contrarian consumer,1,gaming,,,,,,https://play.gamingcouch.com
+The Galway 2664; or, can a computer program make a grown man cry?,,AI-native back office,1,erp,,,,,,https://github.com/charlesroper/C64_music
+Spillover, an app for music source separation based on Stem Fission,,Compute & energy scarcity,1,inference,,,,,,https://spillover.igerman.cc/
+A malleable browser. GPUI,shell powers a new era of desktop apps,Contrarian consumer,1,consumer,,,,,,https://github.com/MorganDavid/describe-browser
+Ouro Linux,A Linux distro with a mind of its own,Compute & energy scarcity,1,inference,,,,,,https://github.com/haelan-ai/ouro-linux
+Nimblechonk,Mistral 5 Nano; lossless 150/3k TPS d/p; 5070 Ti; 32GB RAM,Compute & energy scarcity,1,inference,,,,,,https://github.com/hamb1y/nimblechonk
+NeuroLens,A hook-free mechanistic interpretability toolkit,AI-native back office,1,erp,,,,,,https://github.com/akshitsrivastava04/neurolens
+Fingerprinting which CDN/cloud serves 150 airline,bank and retail sites,,AI-native back office,1,erp,,,,,,https://github.com/inoion/Single-Cloud-Index
+Japan AI List, an Automatic Tracker and Directory of Japan's AI Market,,AI-native back office,1,erp,,,,,,https://www.japanailist.com/
+PingSiren,Lockscreen Siren Alerts for Grafana; UptimeRobot and Sentry,Physical AI / robotics economics,1,robot,,,,,,https://alarm.aldianapps.com/lang/en
+Distributed AI Inference,,Compute & energy scarcity,1,inference,,,,,,https://teale.com/
 Stem Fission, a new music source separation model,,Compute & energy scarcity,1,inference,,,,,,https://github.com/facebookresearch/stem-fission
-Pi Freehand Memory. 30% on token spend, and 40% on task time,,Agent infrastructure / AI devops,1,token spend,,,,,,https://github.com/shovon/pi-freehand-memory
-An HTTP back end with no app code in the request path,,Defense-tech & autonomous systems,1,swarm,,,,,,https://rhttp.vercel.app/
-QKiSS,Relive the digital paper dolls of the 1990s on modern systems,AI-native back office,1,erp,,,,,,https://kuanyui.github.io/qkiss/
-ClaimFeed,Your health insurance claims as a spreadsheet or API,Financial-services decision infrastructure,1,claims,,,,,,https://claimfeed.app/sample
-Water Marbling in the Browser (open source),,Frontier bio/materials re-platformed on AI,1,biology,,,,,,https://marbler.corporateshill.com/welcome
-Turnkey self hosted Muse/Grokbot,,AI-native back office,1,erp,,,,,,https://briglia.dev/apps
-Run websites for $0/mo instead of overpaying Squarespace (OS skill),,AI-native back office,1,erp,,,,,,https://free-website-skill.bensterne.com/
-MachSTT,Speech-to-text API ($0.01/HR; 0.52s GPU; Rust),Compute & energy scarcity,1,inference,,,,,,https://machstt.com
-Rewind,iPhone app that turns your photos into films; stories and maps,Vertical AI-native operating systems,1,os for,,,,,,https://apps.apple.com/us/app/rewind-film/id6828028461
-Watch my agent factory ship project alive,,Agent infrastructure / AI devops,1,orchestration,,,,,,https://fct-npzfc2z2.tunn.rocks
-Australian career and pay explorer from 7,180 Fair Work EBAs,,Contrarian consumer,1,career,,,,,,https://ebarates.com/outcomes/
-Sloppy vibez: iOS local model and agent in iSH sandbox,,Compute & energy scarcity,1,inference,,,,,,https://github.com/alex0com/AgentiSH
-Blood Web,A fast web server for documentation,Agent security & identity,1,vulnerabilities,,,,,,https://news.ycombinator.com/item?id=51078044
+Nvidia’s biggest startup bets since 2023, from AI labs to robots,Over the last few years; Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.,Physical AI / robotics economics,1,robot,,,,,,https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield,While only one startup is crowned the winner of TechCrunch's annual pitch contest; the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees; ,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
 The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield,Every year; TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer; edtech; and social impact Startup Battlefield 200 selectees; along with,Contrarian consumer,1,consumer,,,,,,https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/
 The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield,Every year; TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees; along with a not,Defense-tech & autonomous systems,1,defense,,,,,,https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/
 Mercor acknowledges customers paused projects after security incident,The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.,Financial-services decision infrastructure,1,claims,,,,,,https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/
-Kara raises $8.2M to cool AI chips with lab-grown diamonds,Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.,Compute & energy scarcity,1,ai chips,,,,,,https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/
-How Toyota is betting on a future beyond cars,Toyota is looking beyond the automotive industry as it places bigger bets on robotics; physical AI; energy; aerospace; and other emerging technologies. Through its venture arm; Woven Capital; the auto,Physical AI / robotics economics,2,robot|robotics,,,,,,https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/
