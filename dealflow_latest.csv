@@ -1,15 +1,14 @@
 name,one_liner,top_thesis,keyword_score,matched_keywords,llm_score,llm_rationale,repeat_founder,founder_names,founder_background,url
 Caution,Hosting platform for software you can't afford to have hacked,AI-native back office,1,erp,,,,,,https://www.ycombinator.com/companies/caution
+SudoDate, a Vacation for Agents,,Agent infrastructure / AI devops,1,for agents,,,,,,https://github.com/bschreck/sudo-date
+Helios ADE, all your coding agents in single chat, across machines,,AI-native back office,1,agent-native,,,,,,https://github.com/viditvidit/helios-ade
+Pruning constantterm/gln with static rules (tools and demo, >19% WIP),,Financial-services decision infrastructure,1,claims,,,,,,https://github.com/dan-blank/gln-compact
+98.8% on MNIST with 39 hand,drawn templates and no training,AI-native back office,1,erp,,,,,,https://github.com/kanishkpaul/mnistiny
+Neuro-symbolic MCP microkernel,100% compliance on a local 14B LLM,Agent security & identity,1,compliance,,,,,,https://github.com/1timnightingale/neuroSymbolic
+AdaShape 0.4,a 3D modeler that tries to be uncomplicated,Contrarian consumer,1,consumer,,,,,,https://www.adashape.com
+Realdetector MCP,Reality check and injection firewall for AI agents,AI-native back office,1,erp,,,,,,https://realdetector.ai/agents
+LLM Inference on a VAX,,Compute & energy scarcity,1,inference,,,,,,https://github.com/dboreham/vaxllm
 Openloss,Benchmarking 172 open-weight base LLMs by compression,AI-native back office,1,erp,,,,,,https://openloss.com/
-PrismUV,Catching proxy/hosting traffic on shared consumer ASNs,Contrarian consumer,1,consumer,,,,,,https://github.com/derek518/prismuv
-Open,source; interpretable AI model for databases and spreadsheets,AI-native back office,1,erp,,,,,,https://prereasoner.com/interpretable/
-Wild, Multi,engine Multi-browser Browser,AI-native back office,1,erp,,,,,,https://studiot5.com/wild/
-Robotchichi, a Beach Cleaning Game,,Physical AI / robotics economics,1,robot,,,,,,https://joaquimrocha.com/introducing-robotchichi/
-Human-traffic-SIM,1M synthetic sessions to test bot defenses,Defense-tech & autonomous systems,1,defense,,,,,,https://github.com/dankezo/human-traffic-sim
-a tiny app to track your learning in CS,,Compute & energy scarcity,1,inference,,,,,,https://upskill.sh/
-GPU Pipeline,A shared local AI inference scheduler for Apple Silicon,Compute & energy scarcity,1,inference,,,,,,https://github.com/allengeer/gpupipeline
-LeanLean: a proved way from Lean to machine code,,Financial-services decision infrastructure,1,claims,,,,,,https://leanlean.fillinger.xyz/
-MCP agent governance with signed receipts and schema pinning,,Agent security & identity,1,governance,,,,,,https://www.npmjs.com/package/@oconnectortech/mcp-gateway
 We dug, we pestered, we published: our favorite scoops of 2026,Below is a list of some of our favorites that covered cybersecurity and defense; AI; EVs and autonomous vehicles; venture capital; and climate tech.,Defense-tech & autonomous systems,1,defense,,,,,,https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/
 Nvidia’s biggest startup bets since 2023, from AI labs to robots,Over the last few years; Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.,Physical AI / robotics economics,1,robot,,,,,,https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
 The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield,While only one startup is crowned the winner of TechCrunch's annual pitch contest; the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees; ,AI-native back office,1,erp,,,,,,https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
